@@ -23,23 +23,22 @@ Our projects focus on ethical reverse engineering of device interfaces, robust v
 
 NumCrack currently maintains three core projects targeting the **NumWorks N0120**:
 
-- [**Wirehax**](https://github.com/NumCrack/Wirehax): An open-source exploit to boot unsigned code on Epsilon `20.4.0` - `26.3.0`
-- [**Librehax**](https://librehax.andrei1010.dev/): An exploit to flash the LibreCalc bootloader on Epsilon `26.4.0+`
-- [**LibreCalc**](https://github.com/NumCrack/LibreCalc): An open-source custom bootloader, kernel and userland for Numworks hardware
+- [**Slothax-N0120**](https://slothax.andrei1010.dev/): An [open-source](https://github.com/NumCrack/Slothax-N0120) exploit to flash the LibreCalc bootloader on Epsilon `16.3.0` - `26.4.0`
+- [**Librehax**](https://librehax.andrei1010.dev/): An exploit to flash the LibreCalc bootloader on Epsilon `26.4.1`
+- **LibreCalc**: An [open-source](https://github.com/NumCrack/LibreCalc) custom bootloader, kernel and userland for NumWorks hardware
+
+_We previously maintained **Wirehax** too, an [open-source](https://github.com/NumCrack/Wirehax) exploit to boot unsigned code on Epsilon `20.4.0` - `26.3.0`, but it was officially superseded by Slothax-N0120 on 10-12-2026._
 
 ---
 
 ## Unlocking Timeline
 
-Over the years various projects have existed to unlock your calculator and get a custom bootloader, we listed them for you per Epsilon version:
+Over the years various projects have existed to unlock your calculator and get a custom bootloader. We listed them for you per Epsilon version:
 
 - `<16.3.0`: Your device is already unlocked.
-- `16.3.0` - `18.1.0`: You can use [Phi](https://phi.getomega.dev/) to unlock your device.
-- `18.1.0` - `20.3.0`: There is no unlocker for these versions yet. Technically Wirehax can be ported but we didn't try yet.
-- `20.4.0` - `26.3.0`: You can use [Wirehax with the overwrite_bootloader example](https://github.com/NumCrack/Wirehax/tree/main/examples/overwrite_bootloader) to unlock your device (experienced users only).
-- `26.4.0+`: You can use [Librehax](https://librehax.andrei1010.dev/) to unlock your device.
-
-Librehax hasn't been tested on versions lower than `26.3.0` _yet_. It may still work on those versions! That's for you to find out.
+- `16.3.0` - `26.4.0`: You can use [Slothax-N0120](https://slothax.andrei1010.dev/) to unlock your device.
+- `26.4.1`: You can use [Librehax](https://librehax.andrei1010.dev/) to unlock your device.
+- `26.4.2+`: Librehax is officially patched on these versions. We currently aren't aware of any exploits for these versions. Did you find one? [Feel free to tell us](https://github.com/NumCrack/.github/blob/main/SECURITY.md)!
 
 ---
 
