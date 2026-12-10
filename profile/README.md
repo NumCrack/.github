@@ -27,7 +27,7 @@ NumCrack currently maintains three core projects targeting the **NumWorks N0120*
 - [**Librehax**](https://librehax.andrei1010.dev/): An exploit to flash the LibreCalc bootloader on Epsilon `26.4.1`
 - **LibreCalc**: An [open-source](https://github.com/NumCrack/LibreCalc) custom bootloader, kernel and userland for NumWorks hardware
 
-_We previously maintained **Wirehax** too, an [open-source](https://github.com/NumCrack/Wirehax) exploit to boot unsigned code on Epsilon `20.4.0` - `26.3.0`, but it was officially superseded by Slothax-N0120 on 10-12-2026._
+_We previously maintained **Wirehax** too, an [open-source](https://github.com/NumCrack/Wirehax) exploit to boot unsigned code on Epsilon `20.4.0` - `26.3.0`, but it was officially superseded by Slothax-N0120 on Dec 10, 2026._
 
 ---
 
